@@ -26,6 +26,8 @@ const STOP_LOSS = 0.04;     // sell a position down this much under its cost
 const MAX_HOLD_BARS = 18;
 const MAX_POSITIONS = 4;
 const WEIGHT_BPS = 2000;
+// Orders tolerate 3% adverse move from the decision close; pool impact at
+// these sizes is a few bps, so this only binds on a genuine gap.
 const MAX_SLIPPAGE_BPS = 300;
 
 // Per-symbol close history (raw price units as numbers; only ratios are used).
